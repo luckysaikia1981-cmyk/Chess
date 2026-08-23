@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Central</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>♟️ Chess Central</h1>
+        <p>Facts, Player Ratings & Tournament Data</p>
+    </header>
+
+    <main>
+        <!-- Facts Section -->
+        <section class="box">
+            <h2>💡 Random Chess Fact</h2>
+            <p id="fact-text">Loading...</p>
+            <button onclick="changeFact()">Next Fact</button>
+        </section>
+
+        <!-- Player Lookup via Live API Section -->
+        <section class="box">
+            <h2>🔍 Live Player Rating Lookup</h2>
+            <p>Fetch real-time stats directly from Chess.com:</p>
+            <div class="search-row">
+                <input type="text" id="player-input" placeholder="Enter username (e.g., magnuscarlsen)">
+                <button onclick="getChessStats()">Search</button>
+            </div>
+            <div id="stats-output"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
